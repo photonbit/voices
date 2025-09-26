@@ -53,5 +53,5 @@
   "zom": [
     "/zom/zom1.mp3"
   ],
-  "_base": "http://localhost:5432"
+  "_base": "https://raw.githubusercontent.com/photonbit/voices/main/"
 }
