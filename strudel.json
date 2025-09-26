@@ -1,0 +1,57 @@
+{
+  "bap": [
+    "/bap/bap1.mp3",
+    "/bap/bap2.mp3",
+    "/bap/bap3.mp3"
+  ],
+  "dam": [
+    { "d3": "/dam/dam1.mp3" }
+  ],
+  "dss": [
+    "/dss/dss1.mp3",
+    "/dss/dss2.mp3",
+    "/dss/dss3.mp3",
+    "/dss/dss4.mp3"
+  ],
+  "ksh": [
+    "/ksh/ksh1.mp3",
+    "/ksh/ksh2.mp3",
+    "/ksh/ksh3.mp3"
+  ],
+  "mon": [
+    "/mon/mon1.mp3",
+    "/mon/mon2.mp3",
+    "/mon/mon3.mp3"
+  ],
+  "naz": [
+    "/naz/naz1.mp3",
+    "/naz/naz2.mp3"
+  ],
+  "nor": [
+    {"c3": "/nor/nor1.mp3" },
+    {"c3": "/nor/nor2.mp3" }
+  ],
+  "oap": [
+    "/oap/oap1.mp3"
+  ],
+  "ope": [
+    { "c3": "/ope/ope1.mp3" },
+    { "e3": "/ope/ope2.mp3" },
+    { "e3": "/ope/ope3.mp3" }
+  ],
+  "psh": [
+    "/psh/psh1.mp3"
+  ],
+  "pum": [
+    "/pum/pum1.mp3",
+    "/pum/pum2.mp3",
+    "/pum/pum3.mp3"
+  ],
+  "yap": [
+    "/yap/yap1.mp3"
+  ],
+  "zom": [
+    "/zom/zom1.mp3"
+  ],
+  "_base": "http://localhost:5432"
+}
